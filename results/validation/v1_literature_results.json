@@ -1,0 +1,24 @@
+{
+  "v1_sha256": "a670eaea416f0eb51bf0e9c06c8455cf2b47794585fffe3371d36373e78d3d67",
+  "limiting_checks": "passed",
+  "pet_basal_nmol_per_g_per_min": 2.86,
+  "zhang_control_reported_mean_percent": 140,
+  "zhang_control_reported_sem_percent": 6,
+  "pulse_sensitivity": [
+    {
+      "initial_pulse_uM_equivalent": 0.01,
+      "v1_percent": 474.52247857186836,
+      "solver_difference_percentage_points": 7.943709931623744e-06
+    },
+    {
+      "initial_pulse_uM_equivalent": 0.02,
+      "v1_percent": 477.9531407433335,
+      "solver_difference_percentage_points": 1.3252327335067093e-05
+    },
+    {
+      "initial_pulse_uM_equivalent": 0.04,
+      "v1_percent": 498.030876293084,
+      "solver_difference_percentage_points": 8.735876747323346e-06
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+parameter,value,unit,status,provenance
+fasting_plasma,55.0,µmol/L,measured group mean,Tessari et al. Table 2
+fasting_appearance,33.0,µmol/kg lean mass/h,derived,Tessari et al. Table 3: 0.55 × 60
+fed_appearance,55.2,µmol/kg lean mass/h,derived,Tessari et al. Table 3: 0.92 × 60
+plasma_volume,0.6,L/kg lean mass,illustrative,"Effective pool volume sets response time, not blood volume"
+digestion_rate,1.0,1/h,illustrative,First-order protein-to-luminal tyrosine
+absorption_rate,1.5,1/h,illustrative,Effective luminal uptake
+transit_rate,0.4,1/h,illustrative,Unabsorbed luminal tyrosine loss
+portal_rate,4.0,1/h,illustrative,Effective portal turnover
+hepatic_pass,0.8,fraction,illustrative,Net fraction of incremental portal flux entering plasma
+meal_duration_scale,2.0,h,illustrative,Scales the fed–fasting appearance difference to a scenario bolus
+lat1_tyr_km,64.0,µmol/L,published model input,"Best et al. 2009, tyrosine transport section; effective affinity"
+basal_competition,1.0,unitless,illustrative,Aggregate sum of competitor concentration/affinity
+pet_coefficient,0.052,mL/g/min,human PET estimate,"Wiesel et al. 1991, uptake coefficient"
+brain_response_rate,2.0,1/h,illustrative,Brain extracellular delivery index equilibration and uptake

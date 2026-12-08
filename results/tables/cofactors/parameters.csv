@@ -1,0 +1,8 @@
+parameter,value,unit,status
+BH4_rest,10.0,µM equivalent,assumed
+oxidized_pterin_rest,2.0,µM equivalent,assumed
+oxygen_rest,30.0,µM equivalent,assumed
+BH4_half,10.0,µM equivalent,assumed
+oxygen_half,30.0,µM equivalent,assumed
+oxygen_exchange,4.0,1/h,assumed
+recycle_rate,13.665,1/h,derived from reference TH flux and oxidized pool

@@ -1,0 +1,18 @@
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+mpmath==1.4.1
+networkx==3.7
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pyparsing==3.3.3
+pysb==1.17.0
+python-dateutil==4.0.0
+scipy==1.18.1
+six==1.17.0
+sympy==1.11.1
+tzdata==2026.6; sys_platform == "win32"

@@ -1,0 +1,16 @@
+name,value,unit,status,provenance
+th_rest,27.33,uM/h,derived,10*C0 + 400*E0 + 0.02; rounded paper anchors
+th_km,46.0,uM,published model,Best et al. Fig. 2
+th_ki,160.0,uM,published model,Best et al. TH substrate inhibition fit
+aadc_km,110.0,uM,measured assay,"Recombinant human WT, pH 7.4, Bi et al. doi:10.1016/j.bbrc.2023.08.049"
+vmat_km,2.65,uM,assumed,Illustrative half saturation at resting cytosolic pool
+release_rest,1.0,1/h,published assumption,Best et al. tonic fractional release
+dat_km,0.2,uM,published model,"Best et al. Fig. 8, rat striatal context"
+mao_rate,10.0,1/h,published assumption,Best et al. intracellular turnover
+comt_km,3.0,uM,published model,Best et al. effective extracellular catabolism
+clear_rate,400.0,1/h,published fit,Best et al. effective extracellular removal
+extra_rest,0.02,uM/h,published model output,Best et al. resting extracellular catabolism
+d2_hill,4.0,unitless,published model assumption,Best et al. TH feedback steepness
+d2_floor,0.5,unitless,published model assumption,Best et al. high-dopamine TH feedback floor
+d2_ceiling,5.0,unitless,published model assumption,Best et al. low-dopamine TH feedback ceiling
+release_gain,0.5,unitless,assumed,"Illustrative strength; zero at baseline, varied in scenarios"

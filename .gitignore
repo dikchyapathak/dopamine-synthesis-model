@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+local-results/
+results/Figures/_scratch/

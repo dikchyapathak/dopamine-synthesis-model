@@ -1,0 +1,7 @@
+parameter,value,unit,status
+priming,12.0,1/h,illustrative
+unpriming,48.0,1/h,illustrative
+fusion_rate,5.454545454545455,1/h,derived from reference release and primed pool
+DOPAC_to_HVA,2.0,1/h,illustrative effective conversion
+3MT_to_HVA,2.0,1/h,illustrative effective conversion
+HVA_clearance,3.45,1/h,"Best et al. (2009) model, doi:10.1186/1742-4682-6-21"
