@@ -1,0 +1,6 @@
+numpy==1.26.4
+scipy==1.17.1
+pysb==1.17.0
+matplotlib==3.11.2
+pandas==3.0.6
+pydream==2.0.0

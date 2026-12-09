@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "model"))
 import full_model as v1
 
-FROZEN_SHA = "a91840ce3972ab84a353a7916698e8582886cec3741cb962b41fb44b07cd0be3"
+FROZEN_SHA = "15b31d8cb90f2ee70c824596b1f93382c847a9adaac246ee6ff4dfe0c534bf57"
 N = len(v1.BASE)
 C = len(v1.COFACTOR_STATES)
 VES = v1.STATES.index("Vesicular")

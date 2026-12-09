@@ -33,7 +33,8 @@ PARAMETERS = {
     "d2_hill": (4, "unitless", "published model assumption", "Best et al. TH feedback steepness"),
     "d2_floor": (0.5, "unitless", "published model assumption", "Best et al. high-dopamine TH feedback floor"),
     "d2_ceiling": (5, "unitless", "published model assumption", "Best et al. low-dopamine TH feedback ceiling"),
-    "release_gain": (0.5, "unitless", "assumed", "Illustrative strength; zero at baseline, varied in scenarios"),
+    "release_gain": (0.010051624243435336, "unitless", "pilot fit",
+                     "Best PyDREAM sample for the untreated Zhang et al. (2009) Fig. 4b frequency response"),
 }
 
 
